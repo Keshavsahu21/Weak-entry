@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Work Calendar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Add Work Calendar</h2>
+      <button class="close-btn"></button>
+    </div>
+    <div class="half-day-option">
+      <label>
+        <input type="checkbox" id="halfWorkingCheckbox" />
+        Half working day & half weekend
+      </label>
+    </div>
+
+    <div class="table-container">
+      <table id="calendarTable">
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>All</th>
+            <th>1st</th>
+            <th>2nd</th>
+            <th>3rd</th>
+            <th>4th</th>
+            <th>5th</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="actions">
+      <button class="cancel-btn">Cancel</button>
+      <button class="save-btn">Save</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
